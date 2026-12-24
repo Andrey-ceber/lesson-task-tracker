@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153f38">
+  <title>К уроку · Мои задачи</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand">
+        <svg aria-hidden="true" width="30" height="30" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="6" y="4" width="22" height="25" rx="4"/><path d="M3 10h6M3 16h6M3 22h6M13 16l3 3 6-7"/>
+        </svg>К уроку
+      </div>
+      <span id="storage" role="status"></span>
+    </header>
+    <section class="sheet" aria-label="Подготовка к занятию">
+      <div class="hero">
+        <h1>Мои задачи</h1>
+        <div id="progress" role="status"></div>
+        <div class="meter" aria-hidden="true"><div id="bar"></div></div>
+        <svg class="art" aria-hidden="true" viewBox="0 0 230 150" fill="none" stroke="#102f2b" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+          <ellipse cx="113" cy="130" rx="98" ry="9" fill="#10352f" stroke="none"/>
+          <path d="M23 104h139q-8 12 0 24H23q-15-12 0-24" fill="#ffb356"/>
+          <path d="M31 109h127v14H31q-10-7 0-14" fill="#fff4d8"/>
+          <path d="M43 116h105M54 93H166" stroke="#c3a78a" stroke-width="1.5"/>
+          <path d="M41 78h128q16 13 0 26H41q8-13 0-26" fill="#8bd3b2"/>
+          <path d="M44 83h119q11 8 0 16H44q4-8 0-16" fill="#fff4d8"/>
+          <path d="M60 91h92" stroke="#c3a78a" stroke-width="1.5"/>
+          <path d="M66 91h15v23l-8-6-7 6z" fill="#ef7960"/>
+          <g transform="rotate(-12 105 70)">
+            <path d="M48 54h105v22H48q-15-11 0-22" fill="#f88567"/>
+            <path d="M56 59h97v12H56q-10-6 0-12" fill="#fff4d8"/>
+            <path d="M65 65h75" stroke="#c3a78a" stroke-width="1.5"/>
+          </g>
+          <path d="M161 92l-12-58 3-14 8 12 12 58z" fill="#f9b74d"/>
+          <path d="M149 34l3-14 8 12z" fill="#fff4d8"/>
+          <path d="M176 85l16-62q7-6 11 3l-16 62z" fill="#ef7960"/>
+          <path d="M190 32l11 3M187 40l12 3"/>
+          <path d="M148 70h58l-8 53q-20 11-42 0z" fill="#b9dcc5"/>
+          <path d="M158 80l4 34" stroke="#e6f9d6" stroke-width="4"/>
+          <path d="M22 44q10 0 10-13 0 13 10 13-10 0-10 12 0-12-10-12M105 30l4-11M92 32l-4-7M115 37l9-5" stroke="#ffd28a"/>
+        </svg>
+      </div>
+      <div class="body">
+        <noscript>Для работы списка включите JavaScript в браузере.</noscript>
+        <p id="warning" role="alert"></p>
+        <form novalidate>
+          <div class="label"><label for="title">Новая задача</label><span id="count">0 / 200</span></div>
+          <div class="entry">
+            <input id="title" type="text" autocomplete="off" placeholder="Например, план урока" aria-describedby="error count">
+            <button type="submit"><span aria-hidden="true">＋</span> Добавить</button>
+          </div>
+          <p role="alert" id="error"></p>
+        </form>
+        <div id="filters" role="group" aria-label="Показать задачи">
+          <button data-filter="all">Все <span></span></button>
+          <button data-filter="active">Активные <span></span></button>
+          <button data-filter="done">Готовые <span></span></button>
+        </div>
+        <ul aria-label="Список задач"></ul>
+        <p id="empty" role="status"></p>
+      </div>
+    </section>
+    <footer>Данные хранятся только в этом браузере</footer>
+  </main>
+</body>
+</html>
